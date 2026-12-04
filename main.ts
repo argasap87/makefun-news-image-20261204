@@ -16,6 +16,7 @@ if (!existsSync(src)) {
   console.error('main.ts: entry.png is missing from the repository');
   process.exit(1);
 }
+// The output filename is always entry.png, whatever the source file is named.
 copyFileSync(src, join(outDir, 'entry.png'));
 console.error(`main.ts: copied entry.png (${statSync(src).size} bytes)`);
 
